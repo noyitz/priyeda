@@ -249,6 +249,7 @@ h3 {
 }
 
 .service-card,
+.product,
 .system-panel,
 .steps article,
 .contact-form {
@@ -293,6 +294,40 @@ h3 {
 .steps p,
 .system-panel p {
   color: var(--muted);
+}
+
+.product {
+  display: grid;
+  grid-template-columns: 1fr 2fr auto;
+  align-items: center;
+  gap: 32px;
+  margin-top: 18px;
+  padding: 24px;
+  scroll-margin-top: 96px;
+}
+
+.product .eyebrow {
+  margin-bottom: 10px;
+  letter-spacing: 0.08em;
+}
+
+.product h3,
+.product > p {
+  margin-bottom: 0;
+}
+
+.product > p {
+  color: #c7d8df;
+}
+
+.product .button {
+  gap: 10px;
+  color: var(--cyan);
+  justify-self: start;
+}
+
+.product .button:is(:hover, :focus-visible) {
+  border-color: var(--cyan);
 }
 
 .contact-grid {
@@ -376,6 +411,11 @@ h3 {
 }
 
 @media (max-width: 960px) {
+  .product {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
   .hero-grid,
   .contact-grid {
     grid-template-columns: 1fr;
